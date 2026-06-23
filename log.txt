@@ -1,0 +1,332 @@
+root - INFO - --- CONFIGS STARTS HERE ---
+pyrogram.connection.connection - INFO - Connecting...
+pyrogram.connection.connection - INFO - Connected! Production DC4 - IPv4
+pyrogram.session.session - INFO - NetworkTask started
+pyrogram.session.session - INFO - Session initialized: Layer 158
+pyrogram.session.session - INFO - Device: CPython 3.10.12 - Pyrogram 2.0.106
+pyrogram.session.session - INFO - System: Linux 5.15.0-174-generic (en)
+pyrogram.session.session - INFO - Session started
+pyrogram.session.session - INFO - PingTask started
+pyrogram.session.session - INFO - PingTask stopped
+pyrogram.connection.connection - INFO - Disconnected
+pyrogram.session.session - INFO - NetworkTask stopped
+pyrogram.session.session - INFO - Session stopped
+root - INFO - Telegram says: [401 SESSION_REVOKED] - The authorization has been invalidated, because of the user terminating all sessions (caused by "updates.GetState")
+pyrogram.connection.connection - INFO - Connecting...
+pyrogram.connection.connection - INFO - Connected! Production DC4 - IPv4
+pyrogram.session.session - INFO - NetworkTask started
+pyrogram.session.session - INFO - Session initialized: Layer 158
+pyrogram.session.session - INFO - Device: CPython 3.10.12 - Pyrogram 2.0.106
+pyrogram.session.session - INFO - System: Linux 5.15.0-174-generic (en)
+pyrogram.session.session - INFO - Session started
+pyrogram.session.session - INFO - PingTask started
+pyrogram.client - INFO - [tyler] [LOAD] MessageHandler("broadcast_handler") in group 0 from "plugins.admin"
+pyrogram.client - INFO - [tyler] [LOAD] MessageHandler("status_handler") in group 0 from "plugins.admin"
+pyrogram.client - INFO - [tyler] [LOAD] MessageHandler("restart") in group 0 from "plugins.admin"
+pyrogram.client - INFO - [tyler] [LOAD] MessageHandler("broadcast_handler") in group 0 from "plugins.broadcast"
+pyrogram.client - INFO - [tyler] [LOAD] CallbackQueryHandler("broadcast_confrm") in group 0 from "plugins.broadcast"
+pyrogram.client - INFO - [tyler] [LOAD] CallbackQueryHandler("cb_handlers") in group 0 from "plugins.callbacks"
+pyrogram.client - INFO - [tyler] [LOAD] MessageHandler("start_handler") in group 0 from "plugins.commands"
+pyrogram.client - INFO - [tyler] [LOAD] MessageHandler("delete_thumb_handler") in group 0 from "plugins.commands"
+pyrogram.client - INFO - [tyler] [LOAD] MessageHandler("login_handler") in group 4 from "plugins.commands"
+pyrogram.client - INFO - [tyler] [LOAD] MessageHandler("log_handler") in group 0 from "plugins.log"
+pyrogram.client - INFO - [tyler] [LOAD] MessageHandler("run_speedtest") in group 0 from "plugins.speedtest"
+pyrogram.client - INFO - [tyler] [LOAD] MessageHandler("onbellek") in group 0 from "plugins.temiz"
+pyrogram.client - INFO - [tyler] [LOAD] MessageHandler("deldirecttory") in group 0 from "plugins.temizle"
+pyrogram.client - INFO - [tyler] [LOAD] MessageHandler("get_directoryyy") in group 0 from "plugins.temizle"
+pyrogram.client - INFO - [tyler] [LOAD] MessageHandler("disksil") in group 0 from "plugins.temizlikci"
+pyrogram.client - INFO - [tyler] [LOAD] MessageHandler("diskesil") in group 0 from "plugins.temizlikci"
+pyrogram.client - INFO - [tyler] [LOAD] MessageHandler("set_thumbnail") in group 0 from "plugins.thumbnail"
+pyrogram.client - INFO - [tyler] [LOAD] MessageHandler("set_thumbnail") in group 0 from "plugins.thumbnail"
+pyrogram.client - INFO - [tyler] [LOAD] MessageHandler("delete_thumbnail") in group 0 from "plugins.thumbnail"
+pyrogram.client - INFO - [tyler] [LOAD] MessageHandler("show_thumbnail") in group 0 from "plugins.thumbnail"
+pyrogram.client - INFO - [tyler] [LOAD] MessageHandler("time") in group 0 from "plugins.time"
+pyrogram.client - INFO - [tyler] [LOAD] EditedMessageHandler("echo") in group 0 from "plugins.ytdlp_trigger"
+pyrogram.client - INFO - [tyler] [LOAD] MessageHandler("echo") in group 0 from "plugins.ytdlp_trigger"
+pyrogram.client - INFO - [tyler] Successfully loaded 23 plugins from "plugins"
+pyrogram.dispatcher - INFO - Started 343 HandlerTasks
+__main__ - INFO - indirme Botu with for Pyrogram v2.0.106 (Layer 158) started on Xxxlechxbot. Premium False.
+plugins.ytdlp_trigger - ERROR - Peer id invalid: -1002192515575
+plugins.ytdlp_trigger - INFO - {
+    "_": "User",
+    "id": 5054973867,
+    "is_self": false,
+    "is_contact": false,
+    "is_mutual_contact": false,
+    "is_deleted": false,
+    "is_bot": false,
+    "is_verified": false,
+    "is_restricted": false,
+    "is_scam": false,
+    "is_fake": false,
+    "is_support": false,
+    "is_premium": false,
+    "first_name": "𝙏𝙮𝙡𝙚𝙧",
+    "last_name": "𝘿𝙪𝙧𝙙𝙚𝙣",
+    "status": "UserStatus.RECENTLY",
+    "username": "BayTyler",
+    "language_code": "tr",
+    "dc_id": 1,
+    "photo": {
+        "_": "ChatPhoto",
+        "small_file_id": "AQADAQAD4wtrG-OEwUYAEAIAA6vHTC0BAAMUQaQkq3c3VwAEHgQ",
+        "small_photo_unique_id": "AgAD4wtrG-OEwUY",
+        "big_file_id": "AQADAQAD4wtrG-OEwUYAEAMAA6vHTC0BAAMUQaQkq3c3VwAEHgQ",
+        "big_photo_unique_id": "AgAD4wtrG-OEwUY"
+    }
+}
+plugins.ytdlp_trigger - INFO - ['yt-dlp', '--no-warnings', '--no-check-certificate', '--impersonate', 'chrome', '--extractor-args', 'generic:impersonate', '--add-header', 'Accept: */*', '-j', 'https://gist.github.com/mrsnsercan/07f7e07042a79dd103b3e9c5c0a2c486']
+plugins.ytdlp_trigger - INFO - Traceback (most recent call last):
+  File "/root/dbot/bin/yt-dlp", line 8, in <module>
+    sys.exit(main())
+  File "/root/dbot/lib/python3.10/site-packages/yt_dlp/__init__.py", line 1079, in main
+    _exit(*variadic(_real_main(argv)))
+  File "/root/dbot/lib/python3.10/site-packages/yt_dlp/__init__.py", line 981, in _real_main
+    with YoutubeDL(ydl_opts) as ydl:
+  File "/root/dbot/lib/python3.10/site-packages/yt_dlp/YoutubeDL.py", line 764, in __init__
+    raise YoutubeDLError(
+yt_dlp.utils.YoutubeDLError: Impersonate target "chrome" is not available. Use --list-impersonate-targets to see available targets. You may be missing dependencies required to support this target.
+pyrogram.parser.html - INFO - Unclosed tags: <u> (x1)
+plugins.ytdlp_trigger - ERROR - Peer id invalid: -1002192515575
+plugins.ytdlp_trigger - INFO - {
+    "_": "User",
+    "id": 5054973867,
+    "is_self": false,
+    "is_contact": false,
+    "is_mutual_contact": false,
+    "is_deleted": false,
+    "is_bot": false,
+    "is_verified": false,
+    "is_restricted": false,
+    "is_scam": false,
+    "is_fake": false,
+    "is_support": false,
+    "is_premium": false,
+    "first_name": "𝙏𝙮𝙡𝙚𝙧",
+    "last_name": "𝘿𝙪𝙧𝙙𝙚𝙣",
+    "status": "UserStatus.RECENTLY",
+    "username": "BayTyler",
+    "language_code": "tr",
+    "dc_id": 1,
+    "photo": {
+        "_": "ChatPhoto",
+        "small_file_id": "AQADAQAD4wtrG-OEwUYAEAIAA6vHTC0BAAMUQaQkq3c3VwAEHgQ",
+        "small_photo_unique_id": "AgAD4wtrG-OEwUY",
+        "big_file_id": "AQADAQAD4wtrG-OEwUYAEAMAA6vHTC0BAAMUQaQkq3c3VwAEHgQ",
+        "big_photo_unique_id": "AgAD4wtrG-OEwUY"
+    }
+}
+plugins.ytdlp_trigger - INFO - ['yt-dlp', '--no-warnings', '--no-check-certificate', '--impersonate', 'chrome', '--extractor-args', 'generic:impersonate', '--add-header', 'Accept: */*', '-j', 'https://dizillahd.com/wentworth-5-sezon-6-bolum']
+plugins.ytdlp_trigger - INFO - Traceback (most recent call last):
+  File "/root/dbot/bin/yt-dlp", line 8, in <module>
+    sys.exit(main())
+  File "/root/dbot/lib/python3.10/site-packages/yt_dlp/__init__.py", line 1079, in main
+    _exit(*variadic(_real_main(argv)))
+  File "/root/dbot/lib/python3.10/site-packages/yt_dlp/__init__.py", line 981, in _real_main
+    with YoutubeDL(ydl_opts) as ydl:
+  File "/root/dbot/lib/python3.10/site-packages/yt_dlp/YoutubeDL.py", line 764, in __init__
+    raise YoutubeDLError(
+yt_dlp.utils.YoutubeDLError: Impersonate target "chrome" is not available. Use --list-impersonate-targets to see available targets. You may be missing dependencies required to support this target.
+pyrogram.parser.html - INFO - Unclosed tags: <u> (x1)
+plugins.ytdlp_trigger - ERROR - Peer id invalid: -1002192515575
+plugins.ytdlp_trigger - INFO - {
+    "_": "User",
+    "id": 5054973867,
+    "is_self": false,
+    "is_contact": false,
+    "is_mutual_contact": false,
+    "is_deleted": false,
+    "is_bot": false,
+    "is_verified": false,
+    "is_restricted": false,
+    "is_scam": false,
+    "is_fake": false,
+    "is_support": false,
+    "is_premium": false,
+    "first_name": "𝙏𝙮𝙡𝙚𝙧",
+    "last_name": "𝘿𝙪𝙧𝙙𝙚𝙣",
+    "status": "UserStatus.RECENTLY",
+    "username": "BayTyler",
+    "language_code": "tr",
+    "dc_id": 1,
+    "photo": {
+        "_": "ChatPhoto",
+        "small_file_id": "AQADAQAD4wtrG-OEwUYAEAIAA6vHTC0BAAMUQaQkq3c3VwAEHgQ",
+        "small_photo_unique_id": "AgAD4wtrG-OEwUY",
+        "big_file_id": "AQADAQAD4wtrG-OEwUYAEAMAA6vHTC0BAAMUQaQkq3c3VwAEHgQ",
+        "big_photo_unique_id": "AgAD4wtrG-OEwUY"
+    }
+}
+plugins.ytdlp_trigger - INFO - ['yt-dlp', '--no-warnings', '--no-check-certificate', '--impersonate', 'chrome', '--extractor-args', 'generic:impersonate', '--add-header', 'Accept: */*', '-j', 'https://dizillahd.com/wentworth-5-sezon-6-bolum']
+root - INFO - Stop signal received (SIGINT). Exiting...
+pyrogram.connection.connection - INFO - Connecting...
+pyrogram.connection.connection - INFO - Connected! Production DC4 (media) - IPv4
+pyrogram.session.session - INFO - NetworkTask started
+plugins.ytdlp_trigger - INFO - Traceback (most recent call last):
+  File "/root/dbot/bin/yt-dlp", line 5, in <module>
+    from yt_dlp import main
+  File "/root/dbot/lib/python3.10/site-packages/yt_dlp/__init__.py", line 18, in <module>
+    from .downloader.external import get_external_downloader
+  File "/root/dbot/lib/python3.10/site-packages/yt_dlp/downloader/__init__.py", line 25, in <module>
+    from .dash import DashSegmentsFD
+  File "/root/dbot/lib/python3.10/site-packages/yt_dlp/downloader/dash.py", line 5, in <module>
+    from .fragment import FragmentFD
+  File "/root/dbot/lib/python3.10/site-packages/yt_dlp/downloader/fragment.py", line 10, in <module>
+    from .http import HttpFD
+  File "/root/dbot/lib/python3.10/site-packages/yt_dlp/downloader/http.py", line 6, in <module>
+    from ..networking import Request
+  File "/root/dbot/lib/python3.10/site-packages/yt_dlp/networking/__init__.py", line 4, in <module>
+    from .common import (
+  File "/root/dbot/lib/python3.10/site-packages/yt_dlp/networking/common.py", line 17, in <module>
+    from ._helper import make_ssl_context, wrap_request_errors
+  File "<frozen importlib._bootstrap>", line 1027, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1006, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 688, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 879, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 975, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1074, in get_data
+KeyboardInterrupt
+pyrogram.session.session - INFO - Session initialized: Layer 158
+pyrogram.session.session - INFO - Device: CPython 3.10.12 - Pyrogram 2.0.106
+pyrogram.session.session - INFO - System: Linux 5.15.0-174-generic (en)
+pyrogram.session.session - INFO - Session started
+pyrogram.session.session - INFO - PingTask started
+pyrogram.session.session - INFO - PingTask stopped
+pyrogram.connection.connection - INFO - Disconnected
+pyrogram.session.session - INFO - NetworkTask stopped
+pyrogram.session.session - INFO - Session stopped
+pyrogram.dispatcher - INFO - Stopped 343 HandlerTasks
+pyrogram.session.session - INFO - PingTask stopped
+pyrogram.connection.connection - INFO - Disconnected
+pyrogram.session.session - INFO - NetworkTask stopped
+pyrogram.session.session - INFO - Session stopped
+__main__ - INFO - App Stopped.
+root - INFO - --- CONFIGS STARTS HERE ---
+pyrogram.connection.connection - INFO - Connecting...
+pyrogram.connection.connection - INFO - Connected! Production DC4 - IPv4
+pyrogram.session.session - INFO - NetworkTask started
+pyrogram.session.session - INFO - Session initialized: Layer 158
+pyrogram.session.session - INFO - Device: CPython 3.10.12 - Pyrogram 2.0.106
+pyrogram.session.session - INFO - System: Linux 5.15.0-174-generic (en)
+pyrogram.session.session - INFO - Session started
+pyrogram.session.session - INFO - PingTask started
+pyrogram.session.session - INFO - PingTask stopped
+pyrogram.connection.connection - INFO - Disconnected
+pyrogram.session.session - INFO - NetworkTask stopped
+pyrogram.session.session - INFO - Session stopped
+root - INFO - Telegram says: [401 SESSION_REVOKED] - The authorization has been invalidated, because of the user terminating all sessions (caused by "updates.GetState")
+pyrogram.connection.connection - INFO - Connecting...
+pyrogram.connection.connection - INFO - Connected! Production DC4 - IPv4
+pyrogram.session.session - INFO - NetworkTask started
+pyrogram.session.session - INFO - Session initialized: Layer 158
+pyrogram.session.session - INFO - Device: CPython 3.10.12 - Pyrogram 2.0.106
+pyrogram.session.session - INFO - System: Linux 5.15.0-174-generic (en)
+pyrogram.session.session - INFO - Session started
+pyrogram.session.session - INFO - PingTask started
+pyrogram.client - INFO - [tyler] [LOAD] MessageHandler("broadcast_handler") in group 0 from "plugins.admin"
+pyrogram.client - INFO - [tyler] [LOAD] MessageHandler("status_handler") in group 0 from "plugins.admin"
+pyrogram.client - INFO - [tyler] [LOAD] MessageHandler("restart") in group 0 from "plugins.admin"
+pyrogram.client - INFO - [tyler] [LOAD] MessageHandler("broadcast_handler") in group 0 from "plugins.broadcast"
+pyrogram.client - INFO - [tyler] [LOAD] CallbackQueryHandler("broadcast_confrm") in group 0 from "plugins.broadcast"
+pyrogram.client - INFO - [tyler] [LOAD] CallbackQueryHandler("cb_handlers") in group 0 from "plugins.callbacks"
+pyrogram.client - INFO - [tyler] [LOAD] MessageHandler("start_handler") in group 0 from "plugins.commands"
+pyrogram.client - INFO - [tyler] [LOAD] MessageHandler("delete_thumb_handler") in group 0 from "plugins.commands"
+pyrogram.client - INFO - [tyler] [LOAD] MessageHandler("login_handler") in group 4 from "plugins.commands"
+pyrogram.client - INFO - [tyler] [LOAD] MessageHandler("log_handler") in group 0 from "plugins.log"
+pyrogram.client - INFO - [tyler] [LOAD] MessageHandler("run_speedtest") in group 0 from "plugins.speedtest"
+pyrogram.client - INFO - [tyler] [LOAD] MessageHandler("onbellek") in group 0 from "plugins.temiz"
+pyrogram.client - INFO - [tyler] [LOAD] MessageHandler("deldirecttory") in group 0 from "plugins.temizle"
+pyrogram.client - INFO - [tyler] [LOAD] MessageHandler("get_directoryyy") in group 0 from "plugins.temizle"
+pyrogram.client - INFO - [tyler] [LOAD] MessageHandler("disksil") in group 0 from "plugins.temizlikci"
+pyrogram.client - INFO - [tyler] [LOAD] MessageHandler("diskesil") in group 0 from "plugins.temizlikci"
+pyrogram.client - INFO - [tyler] [LOAD] MessageHandler("set_thumbnail") in group 0 from "plugins.thumbnail"
+pyrogram.client - INFO - [tyler] [LOAD] MessageHandler("set_thumbnail") in group 0 from "plugins.thumbnail"
+pyrogram.client - INFO - [tyler] [LOAD] MessageHandler("delete_thumbnail") in group 0 from "plugins.thumbnail"
+pyrogram.client - INFO - [tyler] [LOAD] MessageHandler("show_thumbnail") in group 0 from "plugins.thumbnail"
+pyrogram.client - INFO - [tyler] [LOAD] MessageHandler("time") in group 0 from "plugins.time"
+pyrogram.client - INFO - [tyler] [LOAD] EditedMessageHandler("echo") in group 0 from "plugins.ytdlp_trigger"
+pyrogram.client - INFO - [tyler] [LOAD] MessageHandler("echo") in group 0 from "plugins.ytdlp_trigger"
+pyrogram.client - INFO - [tyler] Successfully loaded 23 plugins from "plugins"
+pyrogram.dispatcher - INFO - Started 343 HandlerTasks
+__main__ - INFO - indirme Botu with for Pyrogram v2.0.106 (Layer 158) started on Xxxlechxbot. Premium False.
+plugins.ytdlp_trigger - ERROR - Peer id invalid: -1002192515575
+plugins.ytdlp_trigger - INFO - {
+    "_": "User",
+    "id": 5054973867,
+    "is_self": false,
+    "is_contact": false,
+    "is_mutual_contact": false,
+    "is_deleted": false,
+    "is_bot": false,
+    "is_verified": false,
+    "is_restricted": false,
+    "is_scam": false,
+    "is_fake": false,
+    "is_support": false,
+    "is_premium": false,
+    "first_name": "𝙏𝙮𝙡𝙚𝙧",
+    "last_name": "𝘿𝙪𝙧𝙙𝙚𝙣",
+    "status": "UserStatus.RECENTLY",
+    "username": "BayTyler",
+    "language_code": "tr",
+    "dc_id": 1,
+    "photo": {
+        "_": "ChatPhoto",
+        "small_file_id": "AQADAQAD4wtrG-OEwUYAEAIAA6vHTC0BAAMUQaQkq3c3VwAEHgQ",
+        "small_photo_unique_id": "AgAD4wtrG-OEwUY",
+        "big_file_id": "AQADAQAD4wtrG-OEwUYAEAMAA6vHTC0BAAMUQaQkq3c3VwAEHgQ",
+        "big_photo_unique_id": "AgAD4wtrG-OEwUY"
+    }
+}
+plugins.ytdlp_trigger - INFO - ['yt-dlp', '--no-warnings', '--no-check-certificate', '--add-header', 'Accept: */*', '-j', 'https://dizillahd.com/wentworth-5-sezon-6-bolum']
+plugins.ytdlp_trigger - INFO - ERROR: Unsupported URL: https://dizillahd.com/wentworth-5-sezon-6-bolum
+plugins.ytdlp_trigger - ERROR - Peer id invalid: -1002192515575
+plugins.ytdlp_trigger - INFO - {
+    "_": "User",
+    "id": 5054973867,
+    "is_self": false,
+    "is_contact": false,
+    "is_mutual_contact": false,
+    "is_deleted": false,
+    "is_bot": false,
+    "is_verified": false,
+    "is_restricted": false,
+    "is_scam": false,
+    "is_fake": false,
+    "is_support": false,
+    "is_premium": false,
+    "first_name": "𝙏𝙮𝙡𝙚𝙧",
+    "last_name": "𝘿𝙪𝙧𝙙𝙚𝙣",
+    "status": "UserStatus.RECENTLY",
+    "username": "BayTyler",
+    "language_code": "tr",
+    "dc_id": 1,
+    "photo": {
+        "_": "ChatPhoto",
+        "small_file_id": "AQADAQAD4wtrG-OEwUYAEAIAA6vHTC0BAAMUQaQkq3c3VwAEHgQ",
+        "small_photo_unique_id": "AgAD4wtrG-OEwUY",
+        "big_file_id": "AQADAQAD4wtrG-OEwUYAEAMAA6vHTC0BAAMUQaQkq3c3VwAEHgQ",
+        "big_photo_unique_id": "AgAD4wtrG-OEwUY"
+    }
+}
+plugins.ytdlp_trigger - INFO - ['yt-dlp', '--no-warnings', '--no-check-certificate', '--add-header', 'Accept: */*', '-j', 'https://dizilla.to/house-of-david-2-sezon-1-bolum']
+plugins.ytdlp_trigger - INFO - ERROR: Unsupported URL: https://dizillahd.com/house-of-david-2-sezon-1-bolum
+root - INFO - Stop signal received (SIGINT). Exiting...
+pyrogram.connection.connection - INFO - Connecting...
+pyrogram.connection.connection - INFO - Connected! Production DC4 (media) - IPv4
+pyrogram.session.session - INFO - NetworkTask started
+pyrogram.session.session - INFO - Session initialized: Layer 158
+pyrogram.session.session - INFO - Device: CPython 3.10.12 - Pyrogram 2.0.106
+pyrogram.session.session - INFO - System: Linux 5.15.0-174-generic (en)
+pyrogram.session.session - INFO - Session started
+pyrogram.session.session - INFO - PingTask started
+pyrogram.session.session - INFO - PingTask stopped
+pyrogram.connection.connection - INFO - Disconnected
+pyrogram.session.session - INFO - NetworkTask stopped
+pyrogram.session.session - INFO - Session stopped
+pyrogram.dispatcher - INFO - Stopped 343 HandlerTasks
+pyrogram.session.session - INFO - PingTask stopped
+pyrogram.connection.connection - INFO - Disconnected
+pyrogram.session.session - INFO - NetworkTask stopped
+pyrogram.session.session - INFO - Session stopped
+__main__ - INFO - App Stopped.
